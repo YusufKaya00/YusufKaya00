@@ -17,7 +17,7 @@
       <ul>
         <li>🔭 Engineering and administering resilient <b>Kubernetes (RKE2, AKS, OKE)</b> clusters and <b>Rancher</b> control planes across cloud and on-prem environments.</li>
         <li>🏗️ Provisioning infrastructure as code and configuration automation with <b>Terraform</b> & <b>Ansible</b>.</li>
-        <li>⚙️ Automating declarative <b>GitOps</b> delivery & DevSecOps pipelines with <b>ArgoCD</b>, <b>Jenkins</b>, <b>GitLab CI</b>, <b>Azure DevOps</b>, and <b>Trivy</b>.</li>
+        <li>⚙️ Automating declarative <b>GitOps</b> delivery & DevSecOps pipelines with <b>ArgoCD</b>,  <b>GitLab CI</b>, <b>Azure DevOps</b>, and <b>Trivy</b>.</li>
         <li>📊 Full-stack observability and resiliency validation with <b>Prometheus</b>, <b>Grafana</b>, and <b>Chaos Engineering (Chaos Mesh)</b>.</li>
         <li>🤖 Building autonomous <b>Agentic AI</b> workflows and backend systems with <b>Python</b>, <b>Bash</b>, <b>.NET</b>, and <b>TypeScript</b>.</li>
       </ul>
